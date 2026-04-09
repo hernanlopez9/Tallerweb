@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil de Usuario</title>
+    <link rel="stylesheet" href="style-perfil.css">
+</head>
+<body>
+    <div class="perfil-container">
+        <div class="perfil-header">
+            <h1>Perfil de Usuario</h1>
+        </div>
+
+        <div class="perfil-card">
+            <div class="info-section">
+                <label>Nombres:</label>
+                <input type="text" id="nombres" placeholder="Ingresa tus nombres">
+            </div>
+
+            <div class="info-section">
+                <label>Apellidos:</label>
+                <input type="text" id="apellidos" placeholder="Ingresa tus apellidos">
+            </div>
+
+            <div class="info-section">
+                <label>Hobbies:</label>
+                <div class="hobbies-input">
+                    <input type="text" id="hobby-input" placeholder="Agrega un hobby">
+                    <button id="agregar-hobby" class="btn-agregar">Agregar</button>
+                </div>
+                <ul id="lista-hobbies" class="hobbies-lista"></ul>
+            </div>
+
+            <button id="guardar-perfil" class="btn-guardar">Guardar Perfil</button>
+        </div>
+
+        <div id="perfil-guardado" class="perfil-guardado hidden">
+            <h2>Perfil Guardado</h2>
+            <div class="info-display">
+                <p><strong>Nombre Completo:</strong> <span id="display-nombre"></span></p>
+                <p><strong>Hobbies:</strong></p>
+                <ul id="display-hobbies"></ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="pagina2.js"></script>
+</body>
+</html>

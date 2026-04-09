@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Página III</title>
+    <link rel="stylesheet" href="style-calc.css">
+</head>
+<body>
+
+    <main class="calculadora-container">
+        <div class="calculadora">
+            <div class="display">
+                <div class="display-operacion" id="operacion"></div>
+                <div class="display-resultado" id="resultado">0</div>
+            </div>
+
+            <div class="botones">
+                <button class="btn btn-funcion" onclick="calculator.clear()">AC</button>
+                <button class="btn btn-funcion" onclick="calculator.delete()">DEL</button>
+                <button class="btn btn-operador" data-op="÷">÷</button>
+                <button class="btn btn-operador" data-op="×">×</button>
+
+                <button class="btn btn-numero">7</button>
+                <button class="btn btn-numero">8</button>
+                <button class="btn btn-numero">9</button>
+                <button class="btn btn-operador" data-op="−">−</button>
+
+                <button class="btn btn-numero">4</button>
+                <button class="btn btn-numero">5</button>
+                <button class="btn btn-numero">6</button>
+                <button class="btn btn-operador" data-op="+">+</button>
+
+                <button class="btn btn-numero">1</button>
+                <button class="btn btn-numero">2</button>
+                <button class="btn btn-numero">3</button>
+                <button class="btn btn-igual" onclick="calculator.compute()">=</button>
+
+                <button class="btn btn-numero btn-cero">0</button>
+                <button class="btn btn-numero">.</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="pagina3.js" defer></script>
+</body>
+</html>
